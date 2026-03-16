@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+scapy
+pywifi
+psutil
+scikit-learn
+reportlab
+sqlalchemy
